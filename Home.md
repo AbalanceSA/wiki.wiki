@@ -17,6 +17,7 @@ Cet espace centralise les informations essentielles de l'entreprise : notre mét
 - [Outils & Accès](Outils) — Liens et accès aux services
 - [Guide Git](Git) — Pour les non-développeurs et les développeurs
 - [Jira — Bonnes Pratiques](Jira-Bonnes-Pratiques) — Comment utiliser Jira au quotidien
+- [Sécurité](Sécurité) — Règles pour un wiki public
 
 ---
 

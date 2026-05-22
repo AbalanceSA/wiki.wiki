@@ -11,7 +11,7 @@ Cette page centralise les liens et les informations d'accès aux outils utilisé
 | Outil | Usage | Lien |
 |-------|-------|------|
 | **Jira** | Suivi des tâches et gestion de projet (Scrum) | [Accéder à Jira](https://abalance.atlassian.net/jira/software/projects/ON/boards/42/backlog) |
-| **GitHub** | Hébergement du code source | *(ci-un ou lien vers le repo)* |
+| **GitHub** | Hébergement du code source | *(lien vers le repo de l'organisation)* |
 | **Google Drive** | Stockage des documents, fichiers et ressources partagées | [Accéder au Drive](https://drive.google.com/drive/u/2/folders/1beiaDqSZV52zkmW59S9yGpv9lwK7jl1q) |
 
 ## Outils de communication
