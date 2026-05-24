@@ -6,7 +6,7 @@ Jira est notre outil de suivi de projet. Il nous permet de planifier les sprints
 
 ## Liens utiles
 
-- [Board du projet Onlia](https://abalance.atlassian.net/jira/software/projects/ON/boards/42)
+- <a href="https://abalance.atlassian.net/jira/software/projects/ON/boards/42" target="_blank" rel="noopener noreferrer">Board du projet Onlia ↗</a>
 
 ---
 
